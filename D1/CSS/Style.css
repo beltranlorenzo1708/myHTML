@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{box-sizing: border-box;}
+body{
+    font-family: "Mulish", sans-serif;
+}
+
+img, h2{
+    display: inline;
+}
+img{
+    width: 55px;
+    height: auto;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+h1{
+    font-weight:900;
+    font-size: 37.48px;
+    color: #04146c;
+}
+
+h2{
+    font-weight: bold;
+    font-size: 21.56px;
+    color: #0a2ff1;
+}
+
+p{
+    font-weight:400;
+    font-size: 19.973px;
+    color: #04146c;
+    width: 40%;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 70px;
+}
